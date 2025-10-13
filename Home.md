@@ -26,18 +26,14 @@ Entrants join a waiting list during a registration window; organizers run a draw
 
 ## Team Roster
 
-> If the repo/wiki is public, show **only last 4 digits** of student IDs.
-
 | # | Name              | CCID.               | GitHub                                    
 |---|-------------------|---------------------|-------------------------------------------|
 | 1 | Precious Ajilore  | ajilore             | [@preciousiajilore](https://github.com/preciousiajilore)        | 
-| 2 | Temi Akindele     | takindel            | [@userB](https://github.com/userB)        | 
-| 3 | Kulnoor Kaur      | kulnoor             | [@userC](https://github.com/userC)        | 
-| 4 | Onami Ademola     | onamiyeo            | [@userD](https://github.com/userD)        | 
-| 5 | Divine Akata      | divinewi            | [@userD](https://github.com/userD)        | 
-| 6 | Chidinma Obi-Okoye      | obiokoye            | [@userD](https://github.com/userD)        | 
-
-**Contact:** `<team email or Discord channel>`
+| 2 | Temi Akindele     | takindel            | [@takindel](https://github.com/takindel)        | 
+| 3 | Kulnoor Kaur      | kulnoor             | [@kulnoor04](https://github.com/kulnoor04)        | 
+| 4 | Onami Ademola     | onamiyeo            | [@Onamiye](https://github.com/Onamiye)        | 
+| 5 | Divine Akata      | divinewi            | [@OluwaSiri](https://github.com/OluwaSiri)        | 
+| 6 | Chidinma Obi-Okoye      | obiokoye            | [@AirStrip123](https://github.com/AirStrip123)        | 
 
 ---
 
@@ -47,12 +43,6 @@ Entrants join a waiting list during a registration window; organizers run a draw
 
 ---
 
-## How to Navigate
-- Start at **Product Backlog** for scope (SP, Risk, HWC).
-- See **Design** pages for mockups, storyboards, CRCs.
-- Each story has a linked GitHub Issue and a PR with screenshots/GIFs.
-
----
 
 ## Change Log (optional)
 - 2025-10-12: Created initial wiki structure; added backlog and CRC stubs.
