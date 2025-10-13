@@ -64,11 +64,6 @@
 |------|---------|
 | • Save a log of a notification action (who sent it, what type, which event) | NotificationService, Admin |
 
-## Participant
-| **Responsibilities** | **Collaborators** |
-|------|---------|
-| • Browse/search/view events (through QR code)<br>• Join/leave waiting lists<br>• Accept/Decline invitation <br>• View waiting list size and status (receive notifications) | EventDB, WaitingList, NotificationService,ProfileDB, LotteryService |
-
 ## Lottery
 | **Responsibilities** | **Collaborators** |
 |------|---------|
