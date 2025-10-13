@@ -30,11 +30,12 @@ Entrants join a waiting list during a registration window; organizers run a draw
 
 | # | Name              | CCID.               | GitHub                                    
 |---|-------------------|---------------------|-------------------------------------------|
-| 1 | Precious Ajilore  | ajilore             | [@userA](https://github.com/userA)        | 
+| 1 | Precious Ajilore  | ajilore             | [@preciousiajilore](https://github.com/preciousiajilore)        | 
 | 2 | Temi Akindele     | takindel            | [@userB](https://github.com/userB)        | 
 | 3 | Kulnoor Kaur      | kulnoor             | [@userC](https://github.com/userC)        | 
 | 4 | Onami Ademola     | onamiyeo            | [@userD](https://github.com/userD)        | 
 | 5 | Divine Akata      | divinewi            | [@userD](https://github.com/userD)        | 
+| 6 | Chidinma Obi-Okoye      | obiokoye            | [@userD](https://github.com/userD)        | 
 
 **Contact:** `<team email or Discord channel>`
 
