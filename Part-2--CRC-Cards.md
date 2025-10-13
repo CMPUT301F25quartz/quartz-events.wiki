@@ -27,7 +27,7 @@
 ## ProfileDB
 | **Responsibilities** | **Collaborators** |
 |------|---------|
-| • Create/store user id<br>• Update the user information<br>• Delete user profile | AuthenticatorManager, Participant, Admin, Organizer |
+| • Create/store user id<br>• Update the user information<br>• Delete user profile | AuthenticationManager, Participant, Admin, Organizer |
 
 ## Event
 | **Responsibilities** | **Collaborators** |
@@ -38,6 +38,46 @@
 | **Responsibilities** | **Collaborators** |
 |------|---------|
 | • Filter the events for entrants<br>• Show the list of events<br>• Store events in DB | EventDB, Event |
+
+## EventDB
+| **Responsibilities** | **Collaborators** |
+|------|---------|
+| • Manage information/subcollection for an event (id, event, info)<br>• Store all the events and their status | Event, AuthenticationManager, EventList |
+
+## WaitingList
+| **Responsibilities** | **Collaborators** |
+|------|---------|
+| • Add or remove participants<br>• Show the current count/capacity using registration window | Event, EventDB, Lottery, Organizer, Participant |
+
+## AuthenticationManager
+| **Responsibilities** | **Collaborators** |
+|------|---------|
+| • Manage user login and sign up<br>• Create a default user profile (on first login)<br>• Handle sign out<br>• Validate roles (being an organizer, participant, admin) | ProfileDB, User, EventDB |
+
+## NotificationService
+| **Responsibilities** | **Collaborators** |
+|------|---------|
+| • Deliver app notifications (if selected or not invite sent, organizations broadcast<br>• Handle push notifications and in-apps alerts<br>• Create log entry of the notification | Lottery, EventDB, ProfileDB, Organizer, Participant, NotificationLog |
+
+## NotificationLog
+| **Responsibilities** | **Collaborators** |
+|------|---------|
+| • Save a log of a notification action (who sent it, what type, which event) | NotificationService, Admin |
+
+## Participant
+| **Responsibilities** | **Collaborators** |
+|------|---------|
+| • Browse/search/view events (through QR code)<br>• Join/leave waiting lists<br>• Accept/Decline invitation <br>• View waiting list size and status (receive notifications) | EventDB, WaitingList, NotificationService,ProfileDB, LotteryService |
+
+## Lottery
+| **Responsibilities** | **Collaborators** |
+|------|---------|
+| • Do the primary draw of participants for an event<br>• Manage replacement draws<br>• Send notifications to the selected participants<br>• Add log to the notifications of when the draw happened and who drew it | EventDB, WaitingList, Organizer, AuthenticationManager, ProfileDB, NotificationService |
+
+## QRCode
+| **Responsibilities** | **Collaborators** |
+|------|---------|
+| • Generate QR image for the event<br>• Scan and decode QR codes | EventDB, Organizer |
 
 ##USE THIS TEMPLATE PLEASE :)
 ## <Class Name>
