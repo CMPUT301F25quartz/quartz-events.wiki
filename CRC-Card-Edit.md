@@ -1,9 +1,4 @@
 # CRC Cards
-
-> One-file, GitHub-ready CRC cards for the Event Lottery app.  
-> Format: **H2 class name**, responsibilities as bullets, collaborators comma-separated.  
-> Includes Activities, Controllers, DB/Connectors, Services, Models, and **ListAdapters**.
-
 ---
 
 ## User
