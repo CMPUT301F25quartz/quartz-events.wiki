@@ -35,7 +35,7 @@ Entrants join a waiting list during a registration window; organizers run a draw
 ---
 
 ## Milestones
-- **Half-Way Checkpoint:** <date> — Stories marked ✅ in the backlog.
+- **Half-Way Checkpoint:** <date> — Stories marked "Half-way Checkpoint" in the backlog.
 - **Final Deliverable:** <date>
 
 ---
