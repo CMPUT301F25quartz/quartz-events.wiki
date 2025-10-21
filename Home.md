@@ -18,6 +18,10 @@ Entrants join a waiting list during a registration window; organizers run a draw
 ---
 
 ## Quick Links
+- [Team Kanban][kanban]
+
+[kanban]: https://github.com/orgs/CMPUT301F25quartz/projects/4
+
 - [Figma Mockup & Storyboard][figma]
 
 [figma]: https://www.figma.com/design/AzjqQ6LgUD7T0DZ5eiPRGS/Event-Booking-App--EventHub--Community---Community-?node-id=696-23686&t=8uhqx7zxn6GeoXsJ-1
@@ -25,6 +29,8 @@ Entrants join a waiting list during a registration window; organizers run a draw
 - [UI Mockup & Storyboard][ui]
 
 [ui]: https://github.com/CMPUT301F25quartz/quartz-events/wiki/UI-Mockup-&-Story-Board-Sequence
+
+
 
 ---
 
