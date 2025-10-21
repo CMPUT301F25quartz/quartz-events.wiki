@@ -22,6 +22,10 @@ Entrants join a waiting list during a registration window; organizers run a draw
 
 [figma]: https://www.figma.com/design/AzjqQ6LgUD7T0DZ5eiPRGS/Event-Booking-App--EventHub--Community---Community-?node-id=696-23686&t=8uhqx7zxn6GeoXsJ-1
 
+- [UI Mockup & Storyboard][ui]
+
+[ui]: https://github.com/CMPUT301F25quartz/quartz-events/wiki/UI-Mockup-&-Story-Board-Sequence
+
 ---
 
 ## Team Roster
