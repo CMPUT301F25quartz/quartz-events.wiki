@@ -8,7 +8,7 @@
 ## Organizer
 | **Responsibilities** | **Collaborators** |
 |------|---------|
-| • Create/edit/publish events (establish registration window)<br>• Generate the QR code<br>• Manage the waiting list <br>• Generate the QR code <br>• Run the draw (run the lottery, manage replacements) <br>• Send announcements to waiting list/canceled/selected groups <br>• Export attendance list | EventDB, QRCode, NotificationService, Lottery, WaitingList |
+| • Create/edit/publish events (establish registration window & capacity)<br>• Generate the QR code<br>• Manage the waiting list <br>• Generate the QR code <br>• Run the draw (run the lottery, manage replacements) <br>• Send announcements to waiting list/canceled/selected groups <br>• Export attendance list | EventDB, EventController, QRCode, NotificationService, Lottery, WaitingList |
 
 
 
@@ -16,7 +16,7 @@
 ## Admin
 | **Responsibilities** | **Collaborators** |
 |------|---------|
-| • Browse the events/profiles<br>• Moderate/remove events, images, profiles and organizers <br>• Adhere to app policies | : EventDB, ProfileDB, NotificationLog, Authentication |
+| • Browse the events/profiles<br>• Moderate/remove events, images, profiles and organizers <br>• Adhere to app policies | EventDB, ProfileDB, NotificationLog, Authentication, AdminController |
 
 ## AdminActivity
 | **Responsibilities** | **Collaborators** |
