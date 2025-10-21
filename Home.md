@@ -23,7 +23,8 @@ Entrants join a waiting list during a registration window; organizers run a draw
 [kanban]: https://github.com/orgs/CMPUT301F25quartz/projects/4
 
 - [CRC Cards][crc]
-[crc] : https://github.com/CMPUT301F25quartz/quartz-events/wiki/Part-2--CRC-Cards
+
+[crc]: https://github.com/CMPUT301F25quartz/quartz-events/wiki/Part-2--CRC-Cards
 
 - [Figma Mockup & Storyboard][figma]
 
