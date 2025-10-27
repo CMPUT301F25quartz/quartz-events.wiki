@@ -34,3 +34,43 @@ app/
 **Fragments go under com.example.ajilore.code.ui.<feature>.**
 
 ***
+
+
+# GIT BRANCHING STRATEGY (MUST READ!)
+
+**1. main branch**
+* ✅ Always stable, production-ready code
+
+
+* 🔒 Never commit directly here unless you're hotfixing something critical
+
+
+* 🧪 Only merged from dev after testing
+
+
+**2. dev branch**
+* 🧩 Integration branch for all features
+
+
+* 🛠️ This is where you merge team members’ feature branches
+
+
+* 📋 Can be tested on emulators as a working build
+
+
+* ✅ Only merge tested and reviewed PRs here
+
+
+**3. Individual feature branches (e.g. precious, onami, divine,dinma,temi &kulnoor)**
+* 🧪 You do all your work here (UI, logic, Firestore, etc.)
+
+
+* 🔁 When you finish a task or user story, you make a Pull Request into dev
+
+
+* 👀 Someone reviews it (at least one team member!)
+
+
+* ✅ Once approved, it gets merged to dev
+
+
