@@ -74,3 +74,11 @@ app/
 * ✅ Once approved, it gets merged to dev
 
 
+
+***
+
+
+
+# How to Navigate Between Fragments (Helpful!)
+
+* [Android Button Navigation View with Fragments and Navigation Components](https://www.youtube.com/watch?v=MWkplgwdY20)
