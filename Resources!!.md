@@ -83,4 +83,4 @@ app/
 
 * [Android Button Navigation View with Fragments and Navigation Components](https://www.youtube.com/watch?v=MWkplgwdY20)
 
--[Team Git Workflow SOP](https://github.com/CMPUT301F25quartz/quartz-events/wiki/Team-Git-Workflow-SOP)
+- ## [Team Git Workflow SOP](https://github.com/CMPUT301F25quartz/quartz-events/wiki/Team-Git-Workflow-SOP)
