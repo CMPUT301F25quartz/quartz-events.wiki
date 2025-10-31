@@ -14,12 +14,12 @@
 - Team split the user stories from the halfway checkpoint into four groups per person 
 - Tasks organized to minimize dependencies between team members 
 - Groupings organized around feature areas:
-    - Person 1: Entrant discover and join functionality 
-    - Person 2: Notifications and preferences 
-    - Person 3: Profile and history 
-    - Person 4: Organizer event creation/editing 
-    - Person 5: Sending notifications and announcements 
-    - Person 6: Admin functions (browsing profiles, removing users) 
+    - divinewi: Entrant discover and join functionality 
+    - kulnoor: Notifications and preferences 
+    - takindel: Profile and history 
+    - ajilore: Organizer event creation/editing 
+    - onamiyeo: Sending notifications and announcements 
+    - obiokoye: Admin functions (browsing profiles, removing users) 
 
 ### Development Workflow
 
