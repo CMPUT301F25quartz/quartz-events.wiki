@@ -61,13 +61,13 @@
 
 ### Temi
 - **Done**:
-  - 
+  - Creating an entrant class
 - **In-Progress**:
-  - 
+  - Creating the profile/log in page 
 - **Blockers / Risks**:
-  - 
+  - N/A
 - **Help Needed / Decisions**:
-  - 
+  - How to connect the profile page to the organizer and admin pages 
 
 ### Kulnoor
 - **Done**:
