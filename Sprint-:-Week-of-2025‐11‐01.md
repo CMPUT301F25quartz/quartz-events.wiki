@@ -15,6 +15,7 @@
 |---------------|----------|-------------------|-------------|-------|
 | 02.04.01      | Precious | Today             | ☐ Completed |       |
 | 02.04.02      | Precious | Today             | ☐ Completed |       |
+| US 03.01.01   | Dinma    | Today.            | ☐ Completed |      |
 
 
 ## 3) Individual Weekly Updates
@@ -51,13 +52,18 @@
 
 ### Dinma
 - **Done**:
-  - 
+  - Implemented delete button in event adapter
+  - Implemented delete button in user adapter
+  - Added Firestore delete operation
+  - Created confirmation dialog for event deletion
+  -  Completed all Javadoc documentation
+  - Captured screenshots for PR
 - **In-Progress**:
-  - 
+  - Writing unit and integration test cases
 - **Blockers / Risks**:
-  - 
+  - Integrations with Temi's work (Profile page)
 - **Help Needed / Decisions**:
-  - 
+  - N/A
 
 ### Temi
 - **Done**:
