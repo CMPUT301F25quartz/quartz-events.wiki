@@ -11,23 +11,25 @@
   - [ ] Deployed to dev
 
 ## 2) Committed Work (Backlog Items)
-| ID            | Title | Owner(s) | Est     | Status   | Notes |
-|---------------|-------|----------|---------|----------|-------|
-| US 02.01.01   |       |  Precious | Today  | ☐ In-Prog |      |
-| US 02.02.01   |       |  Precious | Today  | ☐ In-Prog |      |
-| US 02.02.01   |       |  Precious | Today  | ☐ In-Prog |      |
+| ID            |  Owner(s)| Est. Timeline     | Status      | Notes |
+|---------------|----------|-------------------|-------------|-------|
+| US 02.01.01   | Precious | Today             | ☐ Completed |       |
+| US 02.01.01   | Precious | Today             | ☐ Completed |       |
+| US 02.02.01,  | Precious | Today             | ☐ Completed |       |
 
 
 ## 3) Individual Weekly Updates
 ### Precious 
 - **Done**:
   - Creating an event
+  - Adding in the QR generator 
 - **In-Progress**:
   - Editing an event
 - **Blockers / Risks**:
   - Javadocs
+  - The functionality 
 - **Help Needed / Decisions**:
-  - TBD
+  - Need to decide how the list of events is going to look like
 
 ### Onami
 - **Done**:
@@ -85,35 +87,18 @@
 - **QA Notes**:
   - 
 
-## 6) Quality & Metrics
-- **Tests**: Unit ___ / UI ___ (pass rate __%)
-- **Bugs**: Open ___ / Closed ___
-- **Velocity**: Planned ___ / Completed ___
-- **Coverage**: ___%
 
 
-## 7) Decisions & Changes
+## 6) Decisions & Changes
 - **Tech / Architecture**:
   - 
 - **Process**:
   - 
 
-## 9) Risks & Mitigations
-| Risk | Impact | Likelihood | Mitigation | Owner |
-|------|--------|------------|------------|-------|
-|      |        |            |            |       |
-
-## 10) Action Items (tracked)
-- [ ] Item — **Owner** (Due: YYYY-MM-DD)
-- [ ] Item — **Owner** (Due: YYYY-MM-DD)
-
 ## 11) Next Sprint Draft
 - **Proposed Goals**:
-  - 
-- **Candidate Backlog**:
-  - 
-- **Dependencies**:
-  - 
+  - Have our backlog completed by Tues 4 Nov.
+  - Set meeting for Wed 5 Nov
+    - Designate tasks for completion of deliverables required for submission
 
----
-**Links**: Board / PRs / CI / Docs: 
+--- 
