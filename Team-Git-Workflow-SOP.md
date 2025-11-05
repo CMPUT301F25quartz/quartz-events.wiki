@@ -200,7 +200,6 @@ _Attach before/after images._
 # This command automatically fetches the branch and switches to it
 ```bash
 gh pr checkout 123
-Copy code
 
 
  CODEOWNERS Example
