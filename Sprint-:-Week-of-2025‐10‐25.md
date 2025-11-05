@@ -15,7 +15,10 @@
 |---------------|----------|-------------------|-------------|-------|
 | US 02.01.01   | Precious | Today             | ☐ Completed |       |
 | US 02.01.01   | Precious | Today             | ☐ Completed |       |
-| US 02.02.01,  | Precious | Today             | ☐ Completed |       |
+| US 02.02.01   | Precious | Today             | ☐ Completed |       |
+| US 03.04.01   | Dinma    | Today             | ☐ Completed |       |
+| US 03.05.01   | Dinma    | Today             | ☐ Completed |       |
+| US 03.01.01   | Dinma    | Today             | ☐ Completed |       |
 
 
 ## 3) Individual Weekly Updates
@@ -53,13 +56,20 @@
 
 ### Dinma
 - **Done**:
-  - 
+  - Implemented AdminEventsFragment
+  - Implemented AdminUsersFragment
+  - Created AdminActivity with Bottom Navigation
 - **In-Progress**:
-  - 
+  - Implement delete functionality (US 03.01.01)
+  - Finish Javadoc documentation
+  - Add confirmation dialogs
+  - Capture screenshots for PR
+  - Complete all test cases
+
 - **Blockers / Risks**:
-  - 
+  - Certain drawable resources not displaying correctly. Soln: Ensure to set the minimum to 48dp
 - **Help Needed / Decisions**:
-  - 
+  - Precious explain switch from General Profile to Admin Profile
 
 ### Temi
 - **Done**:
