@@ -199,7 +199,7 @@ _Attach before/after images._
 ## 15) CODE REVIEW COMMAND
 # This command automatically fetches the branch and switches to it
 ```bash
-gh pr checkout 123
+gh pr checkout 123 # This command automatically fetches the branch and switches to it
 
 
  CODEOWNERS Example
