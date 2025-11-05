@@ -196,7 +196,12 @@ _Attach before/after images._
 
 ---
 
-## 15) CODEOWNERS Example
+## 15) CODE REVIEW COMMAND
+# This command automatically fetches the branch and switches to it
+gh pr checkout 123
+
+
+ CODEOWNERS Example
 
 > **Purpose:** Automatically request review from code owners for changes in specific areas. GitHub will auto‑assign reviewers based on this file.
 
