@@ -1,3 +1,12 @@
+# Attendees
+- Precious
+- Dinma
+- Onami
+- Temi
+- Divine
+- Kulnoor
+
+
 ### Project Timeline and Deliverables
 
 - Project part 3 is due in approximately 10 days 
