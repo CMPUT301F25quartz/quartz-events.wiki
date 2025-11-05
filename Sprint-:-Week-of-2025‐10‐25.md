@@ -18,7 +18,7 @@
 | US 02.02.01   | Precious | Today             | ☐ Completed |       |
 | US 03.04.01   | Dinma    | Today             | ☐ Completed |       |
 | US 03.05.01   | Dinma    | Today             | ☐ Completed |       |
-| US 03.01.01   | Dinma    | Today             | ☐ Completed |       |
+| US 03.01.01   | Dinma    | Today             | ☐ In Progress|       |
 
 
 ## 3) Individual Weekly Updates
