@@ -36,13 +36,21 @@
 
 ### Onami
 - **Done**:
-  - 
+  - Created the "manage events" page with all the events made by the organizer (basic UI)
+  - Created the buttons needed (notify, QR code, edit, select, etc)
+  - Set up the notify entrants buttons to bring up options for selected, chosen, declined, or waiting list
+  - Set up the send notifications system 
+  - tested functionality with dummy data
+  
 - **In-Progress**:
-  - 
+  - Figuring out how to connect with Firebase 
+  - How the draw works to select an entrant
 - **Blockers / Risks**:
-  - 
+  - Need more info on how to get the users from Firebase
 - **Help Needed / Decisions**:
-  - 
+  - Decided to make dummy data first to test
+  - Decided to draw entrants randomly
+  - Set up an inbox collection in Firebase for all entrants
 
 ### Divine
 - **Done**:
