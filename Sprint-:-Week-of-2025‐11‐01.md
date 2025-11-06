@@ -32,13 +32,17 @@
 
 ### Onami
 - **Done**:
-  - 
+  - Notify buttons all set up and working 
+  - Firebase updates accordingly
+  - Integrating with dev branch
 - **In-Progress**:
-  - 
+  - Working on Java docs for the classes I wrote
+  - Writing intent tests for the functionality of the app
 - **Blockers / Risks**:
-  - 
+  - Waiting for login page to be set up, so we can test complete functionality
+  - Some of the tests require other pieces that haven't been set up 
 - **Help Needed / Decisions**:
-  - 
+  - Restrict tests to only the functionality we currently have
 
 ### Divine
 - **Done**:
