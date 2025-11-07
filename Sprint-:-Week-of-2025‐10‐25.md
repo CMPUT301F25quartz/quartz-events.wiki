@@ -19,6 +19,9 @@
 | US 03.04.01   | Dinma    | Today             | ☐ Completed |       |
 | US 03.05.01   | Dinma    | Today             | ☐ Completed |       |
 | US 03.01.01   | Dinma    | Today             | ☐ In Progress|       |
+| US 01.05.04   | Divine   | Today             | ☐ Completed |       |
+| US 01.05.05   | Divine   | Today             | ☐ Completed |       |
+| US 01.01.03   | Divine   | Today             | ☐ In Progress|       |
 
 
 ## 3) Individual Weekly Updates
@@ -54,13 +57,14 @@
 
 ### Divine
 - **Done**:
-  - 
+  - Display total entrants on the waiting list
+  - Display lottery criteria
 - **In-Progress**:
-  - 
+  - Event Details page
 - **Blockers / Risks**:
-  - 
+  - N/A
 - **Help Needed / Decisions**:
-  - 
+  - Need to settle on the design of the event details page cause the figma design is difficult to recreate
 
 ### Dinma
 - **Done**:
