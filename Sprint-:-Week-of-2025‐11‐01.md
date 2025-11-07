@@ -13,10 +13,12 @@
 ## 2) Committed Work (Backlog Items)
 | ID            |  Owner(s)| Est. Timeline     | Status      | Notes |
 |---------------|----------|-------------------|-------------|-------|
-| 02.04.01      | Precious | Today             | ☐ Completed |       |
-| 02.04.02      | Precious | Today             | ☐ Completed |       |
-| US 03.01.01   | Dinma    | Today.            | ☐ Completed |      |
-
+| US 02.04.01   | Precious | Today             | ☐ Completed |       |
+| US 02.04.02   | Precious | Today             | ☐ Completed |       |
+| US 03.01.01   | Dinma    | Today             | ☐ Completed |      |
+| US 01.01.01   | Divine   | Today             | ☐ In Progress |   minor tweaks to join/leave button design and functionality|
+| US 01.01.02   | Divine   | Today             | ☐ In Progress|       |
+| US 01.01.03   | Divine   | Today             | ☐ Completed |      |
 
 ## 3) Individual Weekly Updates
 ### Precious 
@@ -46,13 +48,17 @@
 
 ### Divine
 - **Done**:
-  - 
+  - Event Details page functionality (minor design updates)
 - **In-Progress**:
-  - 
+  - Join and Leave button functionality
+  - Adjusting design of event details page to match our UI mockup as close as possible
 - **Blockers / Risks**:
-  - 
+  - Design is tricky to recreate
+  - weird bug in join/leave button
 - **Help Needed / Decisions**:
-  - 
+  - need to find the bug in the buttons
+  - decided to hide join button when entrant has already joined an event
+  - decided to hide accept and decline button for the final part of the project
 
 ### Dinma
 - **Done**:
