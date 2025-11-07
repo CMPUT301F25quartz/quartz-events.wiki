@@ -18,6 +18,7 @@ Entrants join a waiting list during a registration window; organizers run a draw
 ---
 
 ## Quick Links
+- Javadocs -> code/app/build/outputs/javadoc/index.html
 - [Team Kanban][kanban]
 
 [kanban]: https://github.com/orgs/CMPUT301F25quartz/projects/4
