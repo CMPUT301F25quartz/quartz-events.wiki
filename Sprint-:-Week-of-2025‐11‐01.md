@@ -87,13 +87,17 @@
 
 ### Kulnoor
 - **Done**:
-  - 
+  - Added filter, archive, and mark-all-read button functionalities.
+  - Implemented SendNotificationHelper for real-time Firestore notifications.
+  - Connected notifications to live event data.
+  - Verified Firestore writes and ensured correct message structure.
 - **In-Progress**:
-  - 
+  - Final UI polish and error handling improvements.
 - **Blockers / Risks**:
-  - 
+  - Potential data consistency issues if multiple events push notifications at once.
+  - Notifications not appearing in real time for some users.
 - **Help Needed / Decisions**:
-  - 
+  - Decide retention policy for archived notifications (keep forever or auto-delete after N days).
 
 ## 5) Demos / Artifacts
 - **Screens / GIFs / Links**:
