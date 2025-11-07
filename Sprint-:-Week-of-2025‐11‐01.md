@@ -91,6 +91,7 @@
   - Implemented SendNotificationHelper for real-time Firestore notifications.
   - Connected notifications to live event data.
   - Verified Firestore writes and ensured correct message structure.
+  - Successfully implemented the Disable/Enable notification toggle in the Inbox Fragment.
 - **In-Progress**:
   - Final UI polish and error handling improvements.
 - **Blockers / Risks**:
