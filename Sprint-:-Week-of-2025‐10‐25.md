@@ -95,13 +95,17 @@
 
 ### Kulnoor
 - **Done**:
-  - 
+  - Set up InboxFragment, NotificationAdapter, and NotificationModel.
+  - Implemented RecyclerView for displaying notifications.
+  - Built basic UI and tested with local mock data.
 - **In-Progress**:
-  - 
+  - Cleaning UI layout and button styles.
+  - Replacing demoUser with actual user IDs.
+  - Connecting fragment logic to real Firebase data.
 - **Blockers / Risks**:
-  - 
+  - Need consistent Firestore schema for notifications.
 - **Help Needed / Decisions**:
-  - 
+  - Confirm Firestore path structure (org_events → waiting_list → userId → inbox).
 
 ## 5) Demos / Artifacts
 - **Screens / GIFs / Links**:
