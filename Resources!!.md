@@ -78,6 +78,10 @@ app/
 ***
 
 
+#How to Add Maps
+* [How to get User Location](https://www.youtube.com/watch?v=XimcwP-OzFg)
+
+
 
 # How to Navigate Between Fragments (Helpful!)
 
