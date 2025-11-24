@@ -88,12 +88,12 @@ git push
 
 ## 7) Code Review Checklist
 
-✅ Correctness\
-✅ Tests pass\
-✅ Style/lint\
-✅ Security/privacy\
-✅ Docs updated\
-✅ Focused diff size
+[] Correctness\
+[] Tests pass\
+[] Style/lint\
+[] Security/privacy\
+[] Docs updated\
+[] Focused diff size
 
 ---
 
@@ -184,13 +184,13 @@ Closes #US.1.2.3
 - Modified ...
 - Removed ...
 
-### ✅ Checklist
+### Checklist
 - [ ] Code builds locally
 - [ ] Tests added/updated
 - [ ] Docs updated (README / Wiki)
 - [ ] No console/log errors
 
-### 📸 Screenshots (if UI changes)
+### Screenshots (if UI changes)
 _Attach before/after images._
 ```
 
