@@ -15,7 +15,7 @@
 |---------------|----------|-------------------|-------------|-------|
 | US 02.01.01   | Precious | Today             | ☐ Completed |       |
 | US 01.07.01   | Temi     | 25/11             | ☐ Completed |       |
-
+| US 03.03.01   | Dinma    |  24/11            | ☐ Completed |        
 
 
 ## 3) Individual Weekly Updates
