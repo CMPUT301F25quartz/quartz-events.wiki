@@ -15,8 +15,10 @@
 |---------------|----------|-------------------|-------------|-------|
 | US 02.01.01   | Precious | Today             | ☐ Completed |       |
 | US 01.07.01   | Temi     | 25/11             | ☐ Completed |       |
-| US 03.03.01   | Dinma    |  24/11            | ☐ Completed |        
-
+| US 03.03.01   | Dinma    |  24/11            | ☐ Completed |       |
+| US 03.06.01   | Dinma    |  Today            | ☐ In progress |       |
+| US 03.07.01   | Dinma    |  24/11            | ☐ Not Started |       |
+| US 03.08.01   | Dinma    |  24/11            | ☐ Not Started |       |
 
 ## 3) Individual Weekly Updates
 ### Precious 
@@ -53,14 +55,15 @@
 
 ### Dinma
 - **Done**:
-  - 
+  - Fixed event image loading in admin views 
+  - Implemented, tested & merged US 03.03.01 
 - **In-Progress**:
-  - 
-
+  - Fix profile image loading in admin views
 - **Blockers / Risks**:
-  - 
+  - Waiting on profile image added to firebase, model, UI
+  - Need to clean-up redundant models in the code and firebase
 - **Help Needed / Decisions**:
-  - 
+  - Determining best structure and outline for the view notification logs
 
 ### Temi
 - **Done**:
