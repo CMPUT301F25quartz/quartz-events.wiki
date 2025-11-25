@@ -14,6 +14,7 @@
 | ID            |  Owner(s)| Est. Timeline     | Status      | Notes |
 |---------------|----------|-------------------|-------------|-------|
 | US 02.01.01   | Precious | Today             | ☐ Completed |       |
+| US 01.07.01   | Temi     | 25/11             | ☐ Completed |       |
 
 
 
