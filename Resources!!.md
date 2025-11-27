@@ -81,6 +81,8 @@ app/
 #How to Add Maps
 * [How to get User Location](https://www.youtube.com/watch?v=XimcwP-OzFg)
 * https://youtu.be/mbQd6frpC3g
+* step by step on how to display the map: https://m.youtube.com/watch?v=pOKPQ8rYe6g
+
 
 
 # How to Navigate Between Fragments (Helpful!)
