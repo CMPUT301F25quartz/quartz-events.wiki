@@ -67,11 +67,12 @@
 
 ### Temi
 - **Done**:
-  - 
+  - user is recognized by their device id 
 - **In-Progress**:
+  - displaying the map for the entrants that join a specific event 
   - 
 - **Blockers / Risks**:
-  - 
+  - generating an API key, needs to verify my card and that can take days 
 - **Help Needed / Decisions**:
   - 
 
