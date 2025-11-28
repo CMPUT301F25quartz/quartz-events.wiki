@@ -34,14 +34,16 @@
 
 ### Onami
 - **Done**:
-  - 
+  - Finished with all except one of my user stories
+  - Tested functionality of notification and implemented the automatic feature
+  - Implemented the code for showing the notifications in the user's inbox
   
 - **In-Progress**:
-  - 
+  - Making an automatic replacement feature for when a user is removed or declined the invitation
 - **Blockers / Risks**:
-  - 
+  - Waiting for the accept/decline button to be set up
 - **Help Needed / Decisions**:
-  - 
+  - N/A
 
 ### Divine
 - **Done**:
