@@ -2,7 +2,7 @@
 
 ## 1) Sprint Overview
 - **Sprint #**: 3
-- **Dates**: Sun 23 → Sat 29
+- **Dates**: Sun 23 → Sun 30
 - **Goal / Theme**: Project Part 4
 - **Definition of Done (DoD)**:
   - [ ] Code reviewed
@@ -110,7 +110,8 @@
 
 ## 6) Decisions & Changes
 - **Tech / Architecture**:
-  - 
+  - Adding in an App Camera 
+  = Possible refactoring for classes
 - **Process**:
   - 
 
