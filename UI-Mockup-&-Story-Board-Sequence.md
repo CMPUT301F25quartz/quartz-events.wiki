@@ -6,7 +6,7 @@
 <img width="1433" height="481" alt="image" src="https://github.com/user-attachments/assets/9daaf169-8eee-4970-84eb-f06e329c5785" />
 
 # Story Board Sequence
-<img width="822" height="721" alt="image" src="https://github.com/user-attachments/assets/067c2a7e-12fe-4108-8875-156a441399ef" />
+<img width="991" height="727" alt="image" src="https://github.com/user-attachments/assets/d9185d24-0062-4b5d-bd0c-a0807463ff30" />
 
 **Please view this link to see a higher quality**
 [Figma Url](https://www.figma.com/design/AzjqQ6LgUD7T0DZ5eiPRGS/Team-Quartz--Quartz-Events?node-id=696-23686&t=8uhqx7zxn6GeoXsJ-1)
