@@ -36,7 +36,9 @@ Entrants join a waiting list during a registration window; organizers run a draw
 [ui]: https://github.com/CMPUT301F25quartz/quartz-events/wiki/UI-Mockup-&-Story-Board-Sequence
 
 - [UML][uml]
+
 [uml]: https://github.com/CMPUT301F25quartz/quartz-events/blob/dev/UML_P4_CMPUT301.svg
+
 Hit the download button to view full svg file in web browser
 
 
