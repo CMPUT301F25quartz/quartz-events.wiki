@@ -20,11 +20,11 @@
 | US 01.07.01   | Temi     | 25/11             | ☐ Completed |       |
 | US 03.03.01   | Dinma    |  24/11            | ☐ Completed |       |
 | US 03.06.01   | Dinma    |  25/11            | ☐ Completed |       |
-| US 03.07.01   | Dinma    |  25/11            | ☐ Not Started |       |
-| US 03.08.01   | Dinma    |  25/11            | ☐ Not Started |       |
-| US 01.05.03   | Divine|  27/11            | ☐ In Progress |       |
-| US 01.05.02   | Divine|  27/11            | ☐ In Progress |       |
-| US 01.01.04   | Divine|  27/11            | ☐ Not Started |       |
+| US 03.07.01   | Dinma    |  25/11            | ☐ Completed |       |
+| US 03.08.01   | Dinma    |  25/11            | ☐ Completed |       |
+| US 01.05.03   | Divine|  27/11            | ☐ Completed |       |
+| US 01.05.02   | Divine|  27/11            | ☐ Completed |       |
+| US 01.01.04   | Divine|  27/11            | ☐ Completed |       |
 
 ## 3) Individual Weekly Updates
 ### Precious 
