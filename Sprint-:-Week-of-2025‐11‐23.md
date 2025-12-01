@@ -29,14 +29,19 @@
 ## 3) Individual Weekly Updates
 ### Precious 
 - **Done**:
-  - 
+  - QR Linking to the Event Page
+  - Fixed navigation bugs
+  = Fixed the bug connected to the join/leave waiting list button
+  - Added in entrant cancellation functionality
+  - Updated waiting list and select entrants list to display profile pictures
+  
  
 - **In-Progress**:
-  - 
+  - Changing the event page to show events not made by device id
 - **Blockers / Risks**:
-  - 
+  - Waiting on Kulnoor to finish her part to work on my last issue
 - **Help Needed / Decisions**:
-  - 
+  - N/A
 
 ### Onami
 - **Done**:
