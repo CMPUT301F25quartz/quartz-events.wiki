@@ -93,13 +93,15 @@
 ### Kulnoor
 - **Done**:
   - made the entrant list filtered according to their "response" status
+  - implemented the opt out functionality
 - **In-Progress**:
   - need to implement in the existing waiting list fragment
   - filter button
 - **Blockers / Risks**:
   - Waiting for the accept/decline button to be set up to check if there should be any sort of connect
 - **Help Needed / Decisions**:
-  - Onami helped fix the inbox funcationality
+  - Onami helped fix the inbox functionality
+  - Consulted my TA to understand the correct implementation of the notification opt out functionality
 ## 5) Demos / Artifacts
 - **Screens / GIFs / Links**:
   - 
