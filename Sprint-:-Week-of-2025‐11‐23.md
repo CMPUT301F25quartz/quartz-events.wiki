@@ -13,6 +13,9 @@
 ## 2) Committed Work (Backlog Items)
 | ID            |  Owner(s)| Est. Timeline     | Status      | Notes |
 |---------------|----------|-------------------|-------------|-------|
+| US 02.06.01   | Kulnoor  | 29/11             | ☐ Completed |
+| US 02.06.02   | Kulnoor  | 29/11             | ☐ Completed |
+| US 02.06.03   | Kulnoor  | 29/11             | ☐ Completed |
 | US 02.01.01   | Precious | Today             | ☐ Completed |       |
 | US 01.07.01   | Temi     | 25/11             | ☐ Completed |       |
 | US 03.03.01   | Dinma    |  24/11            | ☐ Completed |       |
@@ -80,13 +83,14 @@
 
 ### Kulnoor
 - **Done**:
-  - 
+  - made the entrant list filtered according to their "response" status
 - **In-Progress**:
-  - 
+  - need to implement in the existing waiting list fragment
+  - filter button
 - **Blockers / Risks**:
-  - 
+  - Waiting for the accept/decline button to be set up to check if there should be any sort of connect
 - **Help Needed / Decisions**:
-  - 
+  - Onami helped fix the inbox funcationality
 ## 5) Demos / Artifacts
 - **Screens / GIFs / Links**:
   - 
